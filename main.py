@@ -6,8 +6,8 @@ from PyQt6.QtWidgets import (QApplication, QMainWindow, QWidget, QVBoxLayout,
 from PyQt6.QtCore import Qt, QTimer
 from PyQt6.QtGui import QColor, QPainter
 
-from paint_scene import PaintScene
-from dialogs import CoordinateDialog
+from scene.paint_scene import PaintScene
+from tools.dialogs import CoordinateDialog
 
 
 class MainWindow(QMainWindow):

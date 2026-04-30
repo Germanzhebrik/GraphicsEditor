@@ -1,10 +1,10 @@
 # shapes.py
 import math
 from PyQt6.QtCore import QPointF, QRectF
-from PyQt6.QtGui import QPainter, QPen, QPainterPath, QPainterPathStroker
-from PyQt6.QtGui import QVector2D
+from PyQt6.QtGui import QPainter, QPen
 from figure import Figure
-import constants
+from tools import constants
+
 
 class Circle(Figure):
     def copy(self) -> Figure:

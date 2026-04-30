@@ -2,9 +2,9 @@ from PyQt6.QtWidgets import QGraphicsScene
 from PyQt6.QtCore import Qt, QPointF
 from PyQt6.QtGui import QTransform, QColor  # Добавлен QColor
 import math
-import constants
-from figure import Figure
-from shapes import Line, Circle, Rectangle, Polyline, RegularPolygon
+from tools import constants
+from figures.figure import Figure
+from figures.shapes import Line, Circle, Rectangle, Polyline, RegularPolygon
 
 
 class PaintScene(QGraphicsScene):

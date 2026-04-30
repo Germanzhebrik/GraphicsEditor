@@ -1,8 +1,8 @@
 from PyQt6.QtWidgets import QGraphicsObject, QStyleOptionGraphicsItem, QWidget
 from PyQt6.QtCore import pyqtSignal, QPointF, QRectF
 from PyQt6 import QtCore
-from PyQt6.QtGui import QPainter, QColor, QPen
-import constants
+from PyQt6.QtGui import QPainter, QColor
+
 
 class Figure(QGraphicsObject):
     pointChanged = pyqtSignal()
